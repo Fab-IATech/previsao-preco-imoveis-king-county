@@ -1,0 +1,27 @@
+{
+    "MAE": 82649.73597415128,
+    "MSE": 13744428418.586058,
+    "RMSE": 117236.63428547434,
+    "R2": 0.7888900285035989,
+    "data_treinamento": "2026-07-20 19:38:19",
+    "variaveis_explicativas": [
+        "bedrooms",
+        "bathrooms",
+        "sqft_living",
+        "sqft_lot",
+        "floors",
+        "waterfront",
+        "view",
+        "condition",
+        "grade",
+        "sqft_basement",
+        "idade_imovel",
+        "foi_reformado",
+        "lat",
+        "long",
+        "faixa_zipcode_faixa_2",
+        "faixa_zipcode_faixa_3",
+        "faixa_zipcode_faixa_4",
+        "faixa_zipcode_faixa_5_alta"
+    ]
+}
