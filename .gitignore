@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Dados grandes (opcional manter fora do Git se o CSV for pesado)
+# data/raw/*.csv
+
+# SO / editores
+.DS_Store
+.vscode/
+.idea/
